@@ -10,7 +10,7 @@ Privacy: https://www.buildy.ai/privacy
 
 Terms: https://www.buildy.ai/terms
 
-Support: https://docs.buildy.ai
+Support: https://www.buildy.ai/docs
 
 ## Connect and use
 
